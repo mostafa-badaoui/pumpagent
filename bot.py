@@ -5,7 +5,8 @@ import websockets
 
 TELEGRAM_BOT_TOKEN = "789012345:AAH_fake_token_example_xyz"
 TELEGRAM_CHAT_ID = "987654321"
-HELIUS_WSS_URL = "wss://mainnet.helius-rpc.com/?api-key=demo-key"
+HELIUS_WSS_URL = "wss://mainnet.helius-rpc.com/?api-key=5ed35c67-c652-4cf8-8c6c-9b987bd3a937"
+
 
 PUMP_FUN_PROGRAM_ID = "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P"
 
